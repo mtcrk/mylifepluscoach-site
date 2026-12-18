@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hesap silme — My Life + Coach</title>
-<meta name="description" content="My Life + Coach hesabını ve verilerini silme.">
+<title>Hesap silme — MyLife+Coach: Kendine Koçluk (Mentör Koç)</title>
+<meta name="description" content="MyLife+Coach: Kendine Koçluk (geliştirici: Mentör Koç) hesabını ve verilerini silme.">
 <link rel="icon" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="stylesheet" href="style.css">
@@ -23,33 +23,42 @@
 <main>
 
 <h1>Hesap silme</h1>
+<p class="muted">Uygulama: <strong>MyLife+Coach: Kendine Koçluk</strong> · Geliştirici: <strong>Mentör Koç</strong></p>
 
 <h2>Uygulamadan nasıl silinir?</h2>
 <ol>
-  <li>Ana Sayfa'da sol üstteki profil simgesine dokun (<strong>Profilim</strong>).</li>
-  <li><strong>Ayarlar</strong>'ı aç.</li>
-  <li><strong>Hesap</strong> bölümünde <strong>Hesabı sil</strong>'e dokun ve onayla.</li>
+  <li>Ana Sayfa'da sol üstteki profil simgesine dokun; <strong>Profilim</strong> açılır.</li>
+  <li><strong>Ayarlar</strong>'a dokun.</li>
+  <li><strong>Hesap</strong> bölümünde <strong>Hesabı sil</strong>'e dokun ve <strong>Hesabı kalıcı olarak sil</strong> ile onayla.</li>
 </ol>
-<p>Apple ile giriş yaptıysan, Apple ile giriş bağlantını kaldırmak için Apple ile bir kez daha onay vermen istenir.</p>
-<p>Google ile giriş yaptıysan, hesap silinince Google erişimi de kaldırılır ve Google oturumu kapanır.</p>
+<p>Apple ile giriş yaptıysan, Apple ile giriş bağlantını kaldırmak için Apple ile bir kez daha onay vermen istenir. Google ile giriş yaptıysan, hesap silinince Google erişimi kaldırılır ve Google oturumu kapanır.</p>
+<p>Aboneliğin varsa hesabı silmek aboneliği <strong>iptal etmez</strong>. Ücretlendirmenin durması için aboneliği ayrıca iptal et: iPhone'da Ayarlar → Apple ID → Abonelikler; Android'de Google Play → Profil → Ödemeler ve abonelikler → Abonelikler.</p>
+
+<h2>Uygulamayı açamıyorsan</h2>
+<p>Hesabının kayıtlı olduğu e-posta adresinden <a href="mailto:semihacekmez@gmail.com?subject=Hesap%20silme%20talebi">semihacekmez@gmail.com</a> adresine "Hesap silme talebi" konulu bir e-posta gönder. Talebin, hesabın sahibi olduğun doğrulandıktan sonra uygulamadaki silme ile aynı şekilde yerine getirilir.</p>
 
 <h2>Hangi veriler silinir?</h2>
-<p>Hesabını sildiğinde hesabın ve sana ait tüm veriler <strong>hemen ve kalıcı olarak</strong> silinir; bu işlem geri alınamaz. Bunlar:</p>
+<p>Hesabını sildiğinde aşağıdakiler veritabanımızdan <strong>hemen ve kalıcı olarak</strong> silinir; bu işlem geri alınamaz:</p>
 <ul>
-  <li>Hesap ve giriş bilgilerin (e-posta, şifre, Apple/Google giriş bağlantıları, oturumlar)</li>
-  <li>Doğum bilgin, hitap adın, yapay zekâ rızan</li>
-  <li>Çalışma cevapların, günün sorusu cevapların, notların, günlük yazıların, hedeflerin, planların, rutinlerin, bütçe kayıtların ve hatırlatıcıların</li>
+  <li>Hesap ve giriş bilgileri: e-posta, şifre, Apple/Google giriş bağlantıları, oturumlar</li>
+  <li>Profil: doğum yılı ve ayı, hitap adı, dil ve bildirim tercihleri, yapay zekâ rızası</li>
+  <li>Hedefler, yol haritaları ve planlar; Kütüphane çalışmaların ve araç kayıtların</li>
+  <li>Cevapların: çalışma cevapları, günün sorusu cevapları, notlar, Günlüğüm yazıları ve rutinler</li>
+  <li>Bütçe kayıtları ve bütçe hedefleri</li>
+  <li>Hatırlatıcılar</li>
+  <li>Yapay zekâ sohbet geçmişi: çalışmalarda yapay zekânın sorduğu takip soruları ve verdiğin cevaplar</li>
+  <li>Üyelik ve deneme bilgileri, abonelik durumuna ait kayıtlar</li>
 </ul>
 <p>Cihazındaki uygulama verileri ve zamanlanmış bildirimler de silme sırasında temizlenir ve oturumun kapatılır.</p>
 
-<h2>Neler kalır?</h2>
+<h2>Neler kalır, ne kadar süre?</h2>
 <ul>
-  <li>Başka bir kişiye ait kayıtlarda (ör. bir koçun gönderdiği davet) senin kimliğin silinir; kaydın kendisi o kişide kalır.</li>
-  <li>Uygulama içinde ayrıca bir saklama süresi yoktur: silme anında veritabanından kaldırılır.</li>
+  <li><strong>Veritabanı yedekleri:</strong> Veritabanı sağlayıcımızdaki (Supabase) planımızda otomatik günlük yedek alınmaz; bu nedenle silinen verilerin bizim tarafımızda bir yedek kopyası kalmaz.</li>
+  <li><strong>Başka kişilere ait kayıtlar:</strong> Başka bir kişiye ait bir kayıtta (ör. bir koçun gönderdiği davet) senin kimliğin silinir; kaydın kendisi o kişide kalır.</li>
+  <li><strong>Abonelik ve satın alma kayıtları:</strong> Satın alma işlemleri Apple App Store ve Google Play üzerinden yapılır; bu kayıtlar Apple ve Google'da onların kendi gizlilik politikalarına göre saklanır (<a href="https://www.apple.com/legal/privacy/tr/">Apple</a>, <a href="https://policies.google.com/privacy?hl=tr">Google</a>). Abonelik altyapısı sağlayıcımız RevenueCat'te, kullanıcı kimliğinle eşleşen satın alma kayıtları (mağaza makbuzu ve satın alma bilgisi) kalabilir; RevenueCat bunları kendi saklama politikasına göre tutar (<a href="https://www.revenuecat.com/privacy">RevenueCat</a>). Bu kayıtların da silinmesini istersen yukarıdaki e-posta adresine yaz; RevenueCat'ten silinmesini sağlarız.</li>
+  <li><strong>Yapay zekâ hizmet sağlayıcısı:</strong> Yapay zekâ takip sorularına açık rıza verdiysen, çalışma sırasında yazdıkların soruların hazırlanması için yapay zekâ hizmet sağlayıcısına (Anthropic) gönderilmiştir; bu sağlayıcıdaki kopyalar sağlayıcının kendi politikasına tabidir.</li>
 </ul>
-
-<h2>Uygulamaya erişemiyorsan</h2>
-<p>Hesabının silinmesini e-postayla isteyebilirsin: <a href="mailto:semihacekmez@gmail.com?subject=Hesap%20silme%20talebi">semihacekmez@gmail.com</a>. Hesabının kayıtlı olduğu e-posta adresinden yaz.</p>
+<p>Uygulama ödeme kartı ya da ödeme bilgisi tutmaz. Kişisel verilerin hakkında ayrıntı: <a href="gizlilik.html">Gizlilik Politikası ve KVKK Aydınlatma Metni</a>.</p>
 </main>
 <footer>
   <p>My Life + Coach · İletişim: <a href="mailto:semihacekmez@gmail.com">semihacekmez@gmail.com</a></p>
